@@ -25,6 +25,14 @@
 | 📡 **Hardware & IoT** | Custom hardware integrated with software, and smart devices you control from a mobile app. |
 | 🧰 **Apps & tools** | Mobile apps and PC productivity tools that solve real, everyday problems. |
 
+### Our apps
+
+| | |
+|---|---|
+| [**DriveAtlas**](https://fayazistudios.com/apps/driveatlas) | Search every drive you own at once, even unplugged ones. Free beta for Windows and Android. |
+| [**PromptPocket**](https://fayazistudios.com/apps/promptpocket) | Send photos, voice notes and files from your phone to your computer and AI tools over Wi-Fi. |
+| [**9Drive**](https://fayazistudios.com/apps/9drive) | Several Google Drive accounts in one dashboard. Open source by Zenhosta, adapted by us. |
+
 ### How we work
 
 1. **Tell us your idea.** We'll understand the problem and suggest the right solution.
